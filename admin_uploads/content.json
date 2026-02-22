@@ -1,0 +1,22 @@
+{
+  "matter-creation::43-50::光子退耦（CMB）": {
+    "text": "当散射变得稀少，光子开始在宇宙中自由传播，形成我们今天观测到的宇宙微波背景（CMB）。",
+    "attachments": [
+      {
+        "id": "1770384401514_36j7v1",
+        "type": "link",
+        "title": "sDBI宇宙学模型是否可能解决S8tension?",
+        "url": "https://arxiv.org/abs/2307.04394",
+        "createdAt": "2026-02-06T13:26:41.514Z"
+      },
+      {
+        "id": "1770384445251_9gri5l",
+        "type": "image",
+        "fileName": "feynman.png",
+        "mimeType": "image/png",
+        "relativePath": "admin_uploads/images/1770384444895_feynman.png",
+        "createdAt": "2026-02-06T13:27:25.251Z"
+      }
+    ]
+  }
+}
